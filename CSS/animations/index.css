@@ -1,0 +1,61 @@
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background-color:blue;
+}
+
+.heart{
+    width:100px;
+    height:100px;
+    background:red;
+    position:relative;
+    transform:rotate(-45deg);
+    animation:beat 1s infinite;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.heart::before,
+.heart::after{
+    content:"";
+    width:100px;
+    height:100px;
+    background:red;
+    border-radius:50%;
+    position:absolute;
+}
+
+.heart::before{
+    top:-50px;
+    left:0;
+}
+
+.heart::after{
+    left:50px;
+    top:0;
+}
+
+.kingu{
+    color:white;
+    font-weight:bold;
+    transform:rotate(45deg); /* fixes text rotation */
+    width: 110px;
+    overflow: hidden;
+    
+}
+
+@keyframes beat{
+    0%{
+        transform:rotate(-45deg) scale(1);
+    }
+    50%{
+        transform:rotate(-45deg) scale(1.2);
+    }
+    100%{
+        transform:rotate(-45deg) scale(0);
+    }
+}
