@@ -17,3 +17,35 @@
     height:500px;
     background:linear-gradient(to left, red,green,blue);
 }
+.container{
+    display: flex;
+    justify-content: center;
+    gap:20px;
+    padding:50px;
+}
+.card{
+    width:250px;
+    height:300px;
+    padding:20px;
+    border-radius:10px;
+    display: flex;
+    /* justify-content: flex-end; */
+    flex-direction: column;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+.card1{
+    background-image: url(../../assets/biryani.jpg);
+    background-repeat: no-repeat;
+    background-image: center;
+    background-size: cover;
+}
+.card2 {
+    background: url(../../assets/burger.jpg) no-repeat center;
+}
+.card3{
+    background: url(../../assets/pizza.jpg) no-repeat center;
+}
+.card:hover{
+    transform:scale(1.3);
+    transition-duration: 3s;
+}
